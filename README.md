@@ -1,6 +1,6 @@
-# Money Tracker Backend
+# MoneyTrackerService (Backend)
 
-Express API configured for Vercel deployment.
+Express API for Money Tracker, configured for Vercel deployment.
 
 ## Setup
 
